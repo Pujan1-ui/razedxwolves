@@ -1,0 +1,2 @@
+RaZeDxWoLVeS — single-page scrolling edition
+Open index.html in a browser or use VS Code Live Server. All four sections are on index.html; old page URLs redirect to their matching sections. Spotify players require internet and are subject to Spotify playback restrictions. The contact form opens the visitor's email application; direct delivery requires a backend. Set og:image to an absolute public URL when publishing. Aprila lettering is the supplied logo image. Track descriptions are suggested editorial copy.
